@@ -12,6 +12,6 @@ En esta clase vamos a implementar el algoritmo para encontrar parejas:
 
 4. En el método checar parejas  primero checar si las dos cartas: primeraCarta y segundaCarta coinciden, si es asi "hallaste un par" sino da un pequeño lapso de tiempo, "Ocultar" las dos cartas. Al terminar este método independientemente de si acertatse o fallaste iniciar la primeraCarta y la segundaCarta.
 
-5.  En la clase CartaMemorama implementar el método Ocultar que se indica en el paso 4. ¿Como debe de ser este método?
+5.  En la clase CartaMemorama implementar el método Ocultar que se indica en el paso 4. ¿Como debe de ser este método?. Como crees que se deba de enterar eset script de lo que hace MemoramaControlador??.
 
 6. En el "if" del metodo "OnMouseDown" agergarle a la condicion el hecho de si es que  "puedeMostrarse" la carta cliqueada del  paso 2 , e indicarle al controlador que se le pase a su método "CartaMostrada()"   precisamente "esta" carta, ya que él necesita saber si es la primera o la segunda.
